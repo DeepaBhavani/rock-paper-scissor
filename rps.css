@@ -1,0 +1,89 @@
+
+.header{
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    text-decoration: wavy;
+    background-image: url("https://images.fineartamerica.com/images/artworkimages/mediumlarge/3/rock-paper-and-scissors-matan-kohn.jpg");
+    background-repeat: no-repeat;
+    width:100vw;
+    height:100vh;
+    background-size:cover;
+    margin:5px solid white;
+}
+.header h1{
+    background-color:aliceblue;
+    color:gray;
+    height:5rem;
+    width:100vw;
+    text-decoration: wavy;
+    padding-top:2rem;
+    font-size:3rem;
+}
+
+
+.main{
+    display:flex;
+    align-items: center;
+    gap:3rem;
+    padding:3rem;
+    justify-content: center;
+}
+.choice{
+    height:200px;
+    width:200px;
+    border-radius:50%;
+    margin:0px;
+}
+.play{
+    background-color:midnightblue;
+    border-radius: 10%;
+    text-decoration: none;
+    display:inline;
+    padding:5px;
+    color:aliceblue;
+}
+
+.choice:hover{
+    border: 5px solid black ;
+    height:230px;
+    width:230px;
+}
+
+.user-score,.comp-score{
+    font-size:3rem;
+    padding:0px;
+    margin:0px;
+}
+
+.score{
+    display:flex;
+    justify-content: center;
+    margin-left:5px;
+    margin-bottom:0px;
+    gap:5rem;
+}
+
+.score-op{
+    display:inline-block;
+    padding:0px;
+    margin:0px;
+    display:inline;
+}
+
+.msg{
+    margin-top:5rem;
+    text-align: center;
+    align-content: center;
+    align-items: center;
+}
+
+.msg-con{
+    background-color: rgb(114, 153, 154);
+    text-align: center;
+    color:aliceblue;
+    display:inline;
+    padding:1rem;
+    margin:2rem;
+    border-radius:10px;
+}
